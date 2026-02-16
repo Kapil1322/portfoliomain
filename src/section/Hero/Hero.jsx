@@ -36,8 +36,8 @@ function Hero() {
             <span>
             <a href="https://www.linkedin.com/in/kapilarit/">
             <img src={LinkedinIcon}></img></a>
-             {/* <a href="https://github.com/Kapil1322">
-            <img src={Git}></img></a> */}
+             <a href="https://github.com/Kapil1322">
+            <img src={Git}></img></a>
             </span>
             <p className={styles.description}>To craft visually appealing and seamless digital experiences that make users love the web</p>
             <a href={cv} download>
